@@ -1,0 +1,25 @@
+{
+  "agent_name": "Email Composer Agent",
+  "agent_id": "6981b6a01232615655494611",
+  "test_message": "Send an email to team@example.com with subject 'Meeting Reminder' and body 'This is a reminder about our team sync tomorrow at 10 AM. Please review the agenda beforehand. Thanks!'",
+  "expected_purpose": "Generates professional email drafts based on user intent and sends emails via Gmail",
+  "timestamp": "2026-02-03T08:51:15.550979",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "action": "email_sent",
+      "recipient": "team@example.com",
+      "subject": "Meeting Reminder",
+      "body": "This is a reminder about our team sync tomorrow at 10 AM. Please review the agenda beforehand. Thanks!",
+      "send_status": "sent",
+      "message": "Email has been successfully sent to team@example.com."
+    },
+    "metadata": {
+      "agent_name": "Email Composer Agent",
+      "timestamp": "2023-11-29T08:43:26Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"action\": \"email_sent\",\n    \"recipient\": \"team@example.com\",\n    \"subject\": \"Meeting Reminder\",\n    \"body\": \"This is a reminder about our team sync tomorrow at 10 AM. Please review the agenda beforehand. Thanks!\",\n    \"send_status\": \"sent\",\n    \"message\": \"Email has been successfully sent to team@example.com.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Email Composer Agent\",\n    \"timestamp\": \"2023-11-29T08:43:26Z\"\n  }\n}"
+}

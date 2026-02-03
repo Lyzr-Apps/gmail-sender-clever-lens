@@ -1,0 +1,16 @@
+{
+  "workflow_name": "Smart Email Composer",
+  "workflow_type": "single_agent",
+  "agents": [
+    {
+      "agent_name": "Email Composer Agent",
+      "agent_id": "6981b6a01232615655494611",
+      "node_id": "email_composer_agent",
+      "agent_type": "single",
+      "tools": ["gmail"],
+      "response_schema": "response_schemas/email_composer_agent_response.json"
+    }
+  ],
+  "created_at": "2026-02-03T00:00:00Z",
+  "status": "complete"
+}
